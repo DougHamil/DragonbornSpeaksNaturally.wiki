@@ -7,7 +7,8 @@ Close Map=press m
 What should I do=press j
 I don't want any more=press esc
 Hello, man=press e
-Hello, brother=press e;I want this=press e
+Hello, brother=press e
+I want this=press e
 Sneak and cancel=switchwindow; press ctrl; sleep 5000; press ctrl
 ```
 
