@@ -1,10 +1,17 @@
-# Add some new commands to DSN
-* press
-* tapkey
-* holdkey
-* releasekey
-* sleep
-* switchwindow
+# How to Use Key Commands
+## Edit your DragonbornSpeaksNaturally.ini file and under the [ConsoleCommands] heading, add your commands like this:
+```
+[ConsoleCommands]
+Open Map=press m
+Close Map=press m
+What should I do=press j
+I don't want any more=press esc
+Hello, man=press e
+Hello, brother=press e;I want this=press e
+Sneak and cancel=switchwindow; press ctrl; sleep 5000; press ctrl
+```
+
+# Available Commands
 
 ## Command press
 ```
