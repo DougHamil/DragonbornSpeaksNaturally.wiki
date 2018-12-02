@@ -1,5 +1,5 @@
 # How to Use Key Commands
-## Edit your DragonbornSpeaksNaturally.ini file and under the [ConsoleCommands] heading, add your commands like this:
+Edit your DragonbornSpeaksNaturally.ini file and under the [ConsoleCommands] heading, add your commands like this:
 ```
 [ConsoleCommands]
 Open Map=press m
